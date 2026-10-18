@@ -1,6 +1,6 @@
 # JobsPipe MCP Server
 
-[![smithery badge](https://smithery.ai/badge/jobspipe/jobspipe-mcp)](https://smithery.ai/servers/jobspipe/jobspipe-mcp)
+[![LightNow](https://lightnow.ai/badge/dev.jobspipe/mcp)](https://lightnow.ai/servers/dev.jobspipe/mcp)
 
 The hosted [Model Context Protocol](https://modelcontextprotocol.io) server for [JobsPipe](https://jobspipe.dev): live job postings from 30+ job boards, ATS feeds and public employment services, normalized into one schema and queryable by AI agents. Nothing to run locally.
 
