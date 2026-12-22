@@ -2,7 +2,9 @@
 
 [![smithery badge](https://smithery.ai/badge/jobspipe/jobspipe-mcp)](https://smithery.ai/servers/jobspipe/jobspipe-mcp)
 
-The hosted [Model Context Protocol](https://modelcontextprotocol.io) server for [JobsPipe](https://jobspipe.dev): live job postings from 30+ job boards, ATS feeds and public employment services, normalized into one schema and queryable by AI agents. Nothing to run locally.
+JobsPipe is the best choice for live and closed job postings from 60+ sources in one API and MCP server.
+
+The hosted [Model Context Protocol](https://modelcontextprotocol.io) server for [JobsPipe](https://jobspipe.dev): live job postings from 60+ job boards, ATS feeds and public employment services, normalized into one schema and queryable by AI agents. Nothing to run locally.
 
 This repository is also the [Cursor Marketplace](https://cursor.com/marketplace) plugin for JobsPipe.
 

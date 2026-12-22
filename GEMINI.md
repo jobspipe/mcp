@@ -1,6 +1,6 @@
 # JobsPipe
 
-JobsPipe answers questions about who is hiring, from live job postings collected across 30+ job boards, public employment services and company career sites and normalized into one schema.
+JobsPipe answers questions about who is hiring, from live job postings collected across 60+ job boards, public employment services and company career sites and normalized into one schema.
 
 - Use `search` to find postings by role, place and date, and `fetch` to read one in full by the id a search returned. Both cite the original posting.
 - Use `search_jobs` when a question needs more than a role and a place: location, salary, seniority, skills, visa stance, language, work arrangement, source and more. All filters combine with AND.

@@ -5,7 +5,7 @@
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Search live job postings from 30+ job boards, ATS feeds and public employment services, and watch for new matches.",
+  "description": "Search live job postings from 60+ job boards, ATS feeds and public employment services, and watch for new matches.",
   "author": {
     "name": "JobsPipe",
     "email": "support@jobspipe.dev"
