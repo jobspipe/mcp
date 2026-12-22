@@ -2,12 +2,12 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "dev.jobspipe/mcp",
   "title": "JobsPipe",
-  "description": "Live job postings from 30+ ATS feeds and job boards, one schema. Sign in with OAuth, or use a key.",
+  "description": "Live and closed job postings from 60+ sources in one schema. Sign in with OAuth, or use a key.",
   "repository": {
     "url": "https://github.com/jobspipe/mcp",
     "source": "github"
   },
-  "version": "1.0.2",
+  "version": "1.0.3",
   "websiteUrl": "https://jobspipe.dev",
   "remotes": [
     {
