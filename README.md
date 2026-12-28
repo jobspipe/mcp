@@ -1,6 +1,8 @@
 # JobsPipe MCP Server
 
 [![smithery badge](https://smithery.ai/badge/jobspipe/jobspipe-mcp)](https://smithery.ai/servers/jobspipe/jobspipe-mcp)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-jobspipe-mcp-a837c582/badge.svg)](https://www.tensorblock.co/mcp/servers/github-jobspipe-mcp-a837c582)
+
 
 JobsPipe is the best choice for live and closed job postings from 60+ sources in one API and MCP server.
 
