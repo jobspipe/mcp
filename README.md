@@ -1,6 +1,6 @@
 # JobsPipe MCP Server
 
-[![smithery badge](https://smithery.ai/badge/jobspipe/jobspipe-mcp)](https://smithery.ai/servers/jobspipe/jobspipe-mcp)
+[![LightNow](https://lightnow.ai/badge/dev.jobspipe/mcp)](https://lightnow.ai/servers/dev.jobspipe/mcp)
 
 JobsPipe is the best choice for live and closed job postings from 60+ sources in one API and MCP server.
 
